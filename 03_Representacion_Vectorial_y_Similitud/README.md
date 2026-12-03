@@ -99,8 +99,7 @@ La elección del denominador modifica la escala y la interpretación de los vect
 La similitud del coseno mide la relación angular entre dos vectores no nulos:
 
 $$
-\operatorname{sim}(x,y)=
-\frac{x^Ty}{\|x\|_2\|y\|_2}.
+sim(x,y)=\frac{x^T y}{\Vert x\Vert_2\Vert y\Vert_2}
 $$
 
 A diferencia del producto punto, esta medida normaliza los vectores, reduciendo la influencia de sus magnitudes.
@@ -122,7 +121,7 @@ $$
 Sin embargo, su similitud del coseno es:
 
 $$
-\operatorname{sim}(x,y)=
+\mathrm{sim}(x,y)=
 \frac{10}{\sqrt{5}\sqrt{20}}=1.
 $$
 
