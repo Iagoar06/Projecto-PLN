@@ -151,7 +151,7 @@ Estas representaciones permiten calcular similitudes entre palabras y explorar a
 
 ## Infografía
 
-![Infografía de representación vectorial](./Plantilla_infografica_03.png)
+![Infografía de representación vectorial](./Plantilla_infografia_03.png)
 
 ## Requisitos de ejecución
 
