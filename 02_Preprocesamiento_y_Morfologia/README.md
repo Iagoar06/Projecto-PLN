@@ -205,6 +205,10 @@ El preprocesamiento nos permite reducir la complejidad del lenguaje antes de apl
 
 Por eso, considero que no siempre es mejor reducir el vocabulario lo máximo posible, sino encontrar un equilibrio entre simplificar el texto y conservar la información necesaria para resolver el problema.
 
+## Infografía
+
+![Infografía de preprocesamiento y morfología](./Infografia_02.png)
+
 ## Referencias
 
 - Material de clase: *Expresiones regulares*.
