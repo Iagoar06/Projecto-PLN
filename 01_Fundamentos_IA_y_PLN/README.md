@@ -171,6 +171,10 @@ Los resultados del estudio de Kosinski muestran el avance de los modelos de leng
 
 Esto me lleva a preguntarme: ¿hasta qué punto podemos considerar inteligente a una máquina que imita el comportamiento humano sin saber si realmente lo comprende?
 
+## Infografía
+
+![Infografía de fundamentos de IA y PLN](./Infografia_01.png)
+
 ## Referencias
 
 - Material de clase: *Introducción al Procesamiento del Lenguaje Natural*.
