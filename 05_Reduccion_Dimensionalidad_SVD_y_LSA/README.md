@@ -249,6 +249,10 @@ El teorema de Eckart-Young nos permite justificar matemáticamente por qué cons
 
 Sin embargo, reducir el error de reconstrucción no significa necesariamente conservar toda la información semántica de un texto. Por eso, considero importante elegir el número de componentes dependiendo del problema que queremos resolver.
 
+## Infografía
+
+![Infografía de reducción dimensional, SVD y LSA](./Infografia_05.png)
+
 ## Referencias
 
 - Notas y prácticas de clase.
