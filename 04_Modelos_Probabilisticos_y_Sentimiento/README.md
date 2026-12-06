@@ -215,6 +215,10 @@ Aunque sabemos que las palabras de una oración no son necesariamente independie
 
 Esto muestra cómo, en las matemáticas aplicadas, podemos utilizar supuestos que no representan perfectamente la realidad, pero que nos permiten obtener buenas aproximaciones sin aumentar demasiado la complejidad del problema.
 
+## Infografía
+
+![Infografía de modelos probabilísticos y sentimiento](./Infografia_04.png)
+
 ## Referencias
 
 - Notas y prácticas de clase.
