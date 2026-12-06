@@ -277,6 +277,10 @@ Las redes neuronales muestran cómo, mediante la composición de funciones y la 
 
 Sin embargo, como sucede con la generación de calaveritas, obtener una respuesta coherente no garantiza que el modelo cumpla todas las condiciones del problema. Por eso, considero importante entender tanto el funcionamiento matemático del modelo como sus limitaciones.
 
+## Infografía
+
+![Infografía de redes neuronales para PLN](./Infografia_06.png)
+
 ## Referencias
 
 - Notas y prácticas de clase.
